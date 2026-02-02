@@ -1,0 +1,304 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Korean resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#pragma code_page(949)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\FEV_access.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""l.kor\\afxres.rc""          // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON    DISCARDABLE     "res\\FEV_access.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_FEV_ACCESS_DIALOG DIALOGEX 0, 0, 347, 362
+STYLE WS_POPUP | WS_VISIBLE
+EXSTYLE WS_EX_APPWINDOW
+FONT 9, "굴림"
+BEGIN
+    CONTROL         "",IDC_STATIC_Show,"Static",SS_BITMAP,0,0,11,11
+    PUSHBUTTON      "Open",IDC_BUTTON_SteerOPEN,296,250,42,14
+    CONTROL         "Extended",IDC_CHECK_EXTENDED,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,238,244,46,10
+    CONTROL         "RTR",IDC_CHECK_RTR,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,238,254,30,10
+    CONTROL         "No auto fetch",IDC_CHECK_NOFETCH,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,238,264,59,10
+    EDITTEXT        IDC_EDIT_Show,305,232,34,14,ES_AUTOHSCROLL
+    LTEXT           "Received Frames",IDC_STATIC_RF,238,275,58,8
+    CONTROL         "0",IDC_STATIC_RECEIVE_COUNT,"Static",SS_LEFTNOWORDWRAP | 
+                    WS_GROUP,302,275,25,8,WS_EX_RIGHT
+    GROUPBOX        "Steering Sensor",IDC_STATIC,235,222,110,66
+    GROUPBOX        "BMS",IDC_STATIC,235,121,110,98
+    GROUPBOX        "Rear Right Motor",IDC_STATIC,121,174,110,46
+    GROUPBOX        "Rear Left Motor",IDC_STATIC,5,174,110,45
+    GROUPBOX        "Front Left Motor",IDC_STATIC,5,121,110,51
+    GROUPBOX        "Front Right Motor",IDC_STATIC,121,121,110,52
+    GROUPBOX        "Driving Input",IDC_STATIC,4,69,341,51
+    LTEXT           "Total Torque Input [Nm]",IDC_STATIC_TQ,10,86,80,8
+    CONTROL         "0",IDC_STATIC_TorqueInput,"Static",SS_LEFTNOWORDWRAP | 
+                    WS_GROUP,95,86,55,8,WS_EX_RIGHT
+    LTEXT           "PRND",IDC_STATIC_RF3,10,96,20,8
+    CONTROL         "P",IDC_STATIC_PRND,"Static",SS_LEFTNOWORDWRAP | 
+                    WS_GROUP,125,96,25,8,WS_EX_RIGHT
+    LTEXT           "BDU",IDC_STATIC_BDU,10,106,15,8
+    CONTROL         "Off",IDC_STATIC_BDUstatus,"Static",SS_LEFTNOWORDWRAP | 
+                    WS_GROUP,125,106,25,8,WS_EX_RIGHT
+    EDITTEXT        IDC_EDIT_COMPORTNUM_BMS,238,136,32,13,ES_AUTOHSCROLL
+    PUSHBUTTON      "Open",IDC_BUTTON_BMSOPEN,270,134,26,15
+    LTEXT           "Voltage [V]",IDC_STATIC,239,151,39,8
+    LTEXT           "Current [A]",IDC_STATIC,239,163,47,8
+    LTEXT           "Max Voltage [V]",IDC_STATIC_MAXV,239,176,55,8
+    LTEXT           "Min Voltage [V]",IDC_STATIC_MINV,239,189,53,8
+    LTEXT           "Temperature [℃]",IDC_STATIC_TEMP,239,202,58,8
+    EDITTEXT        IDC_EDIT_VOLTAGE,302,151,33,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CURRENT,302,163,33,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_MAX_VOLTAGE,302,176,33,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_MINVOLTAGE,302,189,33,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_TEMP,302,202,33,12,ES_AUTOHSCROLL
+    LTEXT           "RPM",IDC_STATIC,9,138,39,8
+    LTEXT           "Iq",IDC_STATIC,9,150,47,8
+    EDITTEXT        IDC_EDIT_SPEED_FL,73,136,33,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_ID_FL,73,150,33,12,ES_AUTOHSCROLL
+    LTEXT           "RPM",IDC_STATIC,9,192,39,8
+    LTEXT           "Iq",IDC_STATIC,9,206,47,8
+    EDITTEXT        IDC_EDIT_SPEED_RL,73,192,33,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_ID_RL,73,204,33,12,ES_AUTOHSCROLL
+    LTEXT           "RPM",IDC_STATIC,127,192,39,8
+    LTEXT           "Iq",IDC_STATIC,127,204,47,8
+    EDITTEXT        IDC_EDIT_SPEED_RR,190,190,33,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_ID_RR,190,204,33,12,ES_AUTOHSCROLL
+    LTEXT           "RPM",IDC_STATIC,127,138,39,8
+    LTEXT           "Iq",IDC_STATIC,127,150,47,8
+    EDITTEXT        IDC_EDIT_SPEED_FR,190,136,33,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_ID_FR,190,150,33,12,ES_AUTOHSCROLL
+    GROUPBOX        "IMU",IDC_STATIC,6,222,224,66
+    LTEXT           "ax [m/s]",IDC_STATIC,9,250,32,8
+    LTEXT           "ay [m/s]",IDC_STATIC,9,261,32,8
+    LTEXT           "az [m/s]",IDC_STATIC_MAXV2,9,273,32,8
+    EDITTEXT        IDC_EDIT_IMU_AX,44,248,37,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_IMU_AY,44,260,37,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_IMU_AZ,44,272,37,12,ES_AUTOHSCROLL
+    LTEXT           "ωx [deg/s]",IDC_STATIC,83,250,39,8
+    LTEXT           "ωy [deg/s]",IDC_STATIC,83,262,39,8
+    LTEXT           "ωz [deg/s]",IDC_STATIC_MAXV3,83,274,39,8
+    EDITTEXT        IDC_EDIT_IMU_WX,122,248,37,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_IMU_WY,122,260,37,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_IMU_WZ,122,272,37,12,ES_AUTOHSCROLL
+    LTEXT           "Bx [μT]",IDC_STATIC,161,250,27,8
+    LTEXT           "By [μT]",IDC_STATIC,161,262,27,8
+    LTEXT           "Bz [μT]",IDC_STATIC_MAXV4,161,274,27,8
+    EDITTEXT        IDC_EDIT_IMU_BX,190,248,36,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_IMU_BY,190,260,36,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_IMU_BZ,190,272,36,12,ES_AUTOHSCROLL
+    LTEXT           "Steering Angle [deg]",IDC_STATIC_ANGLE,238,232,69,8
+    LTEXT           "0",IDC_STATIC_WATCHDOG,302,136,37,10
+    EDITTEXT        IDC_EDIT_Tire,263,82,35,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "Confirm",IDC_BUTTON,303,80,34,13
+    LTEXT           "Tire Radius [m]",IDC_STATIC,203,84,53,11
+    EDITTEXT        IDC_EDIT_Speedkph,263,100,35,12,ES_AUTOHSCROLL
+    LTEXT           "Vehicle  Speed [km/h]",IDC_STATIC,177,100,79,11
+    LTEXT           "PD",IDC_STATIC_PD,135,78,24,8
+    PUSHBUTTON      "Test",IDC_BUTTON1,303,98,34,14
+    PUSHBUTTON      "DYC ON",IDC_BUTTON_DYCON,290,288,50,27
+    PUSHBUTTON      "DYC OFF",IDC_BUTTON_DYCOFF,235,287,50,28
+    LTEXT           "Mz",IDC_STATIC_Mzz,168,24,11,8
+    CONTROL         "0",IDC_STATIC_DYC_Mz,"Static",SS_LEFTNOWORDWRAP | 
+                    WS_GROUP,227,25,118,8,WS_EX_RIGHT
+    LTEXT           "Tin_RR",IDC_STATIC_RF6,168,35,24,8
+    CONTROL         "0",IDC_STATIC_DYC_Tin_RR,"Static",SS_LEFTNOWORDWRAP | 
+                    WS_GROUP,227,35,118,8,WS_EX_RIGHT
+    LTEXT           "Tin_RL",IDC_STATIC_RF7,168,46,23,8
+    CONTROL         "0",IDC_STATIC_DYC_Tin_RL,"Static",SS_LEFTNOWORDWRAP | 
+                    WS_GROUP,227,46,118,8,WS_EX_RIGHT
+    LTEXT           "Betadot_gamma",IDC_STATIC_RF8,168,57,53,8
+    CONTROL         "0",IDC_STATIC_DYC_Betadot_gamma,"Static",
+                    SS_LEFTNOWORDWRAP | WS_GROUP,226,57,119,8,WS_EX_RIGHT
+    LTEXT           "ref. cur. par. K",IDC_STATIC_RF9,169,3,48,8
+    CONTROL         "0",IDC_STATIC_DYC_RefK,"Static",SS_LEFTNOWORDWRAP | 
+                    WS_GROUP,224,3,121,8,WS_EX_RIGHT
+    LTEXT           " cur. par. K",IDC_STATIC_RF10,179,14,38,8
+    CONTROL         "0",IDC_STATIC_DYC_K,"Static",SS_LEFTNOWORDWRAP | 
+                    WS_GROUP,221,14,124,8,WS_EX_RIGHT
+    PUSHBUTTON      "RemoveOffset",IDC_BUTTON_RO,180,287,50,28
+    PUSHBUTTON      "DisturbanceL",IDC_BUTTON_DisturbanceL,69,288,50,28
+    PUSHBUTTON      "DisturbanceR",IDC_BUTTON_DisturbanceR,124,287,50,28
+END
+
+IDD_DIALOG1 DIALOG DISCARDABLE  0, 0, 187, 96
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Dialog"
+FONT 10, "System"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,130,7,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,130,24,50,14
+END
+
+
+#ifndef _MAC
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041204B0"
+        BEGIN
+            VALUE "CompanyName", "\0"
+            VALUE "FileDescription", "FEV_access MFC 응용 프로그램\0"
+            VALUE "FileVersion", "1, 0, 0, 1\0"
+            VALUE "InternalName", "FEV_access\0"
+            VALUE "LegalCopyright", "Copyright (C) 2013\0"
+            VALUE "LegalTrademarks", "\0"
+            VALUE "OriginalFilename", "FEV_access.EXE\0"
+            VALUE "ProductName", "FEV_access 응용 프로그램\0"
+            VALUE "ProductVersion", "1, 0, 0, 1\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 1200
+    END
+END
+
+#endif    // !_MAC
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_FEV_ACCESS_DIALOG, DIALOG
+    BEGIN
+        RIGHTMARGIN, 345
+        BOTTOMMARGIN, 360
+    END
+
+    IDD_DIALOG1, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 180
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 89
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_ABOUTBOX            "FEV_access 정보(&A)..."
+END
+
+#endif    // Korean resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE 18, 1
+#pragma code_page(949)
+#endif //_WIN32
+#include "res\FEV_access.rc2"  // non-Microsoft Visual C++ edited resources
+#include "l.kor\afxres.rc"          // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

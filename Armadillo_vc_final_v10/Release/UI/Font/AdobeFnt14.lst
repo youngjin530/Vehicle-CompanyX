@@ -1,0 +1,61 @@
+%!Adobe-FontList 1.14
+%Locale:0x412
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Univers
+FamilyName:Univers 55
+StyleName:Regular
+FullName:Univers 55
+MenuName:Univers 55
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\root\Armadillo\UI\Font\Univers 55 Roman.ttf
+DataFormat:sfntData
+FileLength:55428
+FileModTime:971843434
+WeightClass:400
+WidthClass:5
+AngleClass:0
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:UniversCondensedOblique
+FamilyName:Univers
+StyleName:CondensedOblique
+FullName:Univers CondensedOblique
+MenuName:Univers
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\root\Armadillo\UI\Font\Univers 57 Condensed Oblique.ttf
+DataFormat:sfntData
+FileLength:37492
+FileModTime:1100953612
+WeightClass:400
+WidthClass:5
+AngleClass:0
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:PFM
+FontName:Univers-Condensed
+NumMMAxes:0
+OutlineFileName:C:\root\Armadillo\UI\Font\Univers 57 Condensed.pfm
+FileLength:1043
+FileModTime:1137746392
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:PFM
+FontName:Univers-CondensedBold
+NumMMAxes:0
+OutlineFileName:C:\root\Armadillo\UI\Font\Univers 67 Bold Condensed.pfm
+FileLength:1052
+FileModTime:877027942
+%EndFont
+

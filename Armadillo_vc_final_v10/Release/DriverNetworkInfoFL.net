@@ -1,0 +1,9 @@
+<HEAD>
+	<SIZE>1<end_SIZE>
+<end_HEAD>
+<Communications>
+	<Communication_0>CAN ; COM: 8 ; 19200 ; 8 ; 0 ; 0 ; 0 ; CAN: 1 ; Kvaser ; PCIcan-D ; 0 ; 6 ; 1 ; 0 ; 0.0.0.0 ; ; ; 0<end_Communication_0>
+<end_Communications>
+<Application Names>
+	<Communication_0>Application1_CAN_ID1<end_Communication_0>
+<end_Application Names>
